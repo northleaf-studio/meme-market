@@ -50,7 +50,7 @@ A complete, secure, production-ready codebase:
 
 **Railway Deployment:**
 1. Railway > New Project > Deploy from GitHub
-2. Select bharathk2498/meme-market
+2. Select northleaf-studio/meme-market
 3. Root directory: /backend
 4. Add environment variables (from .env.example)
 5. Deploy
@@ -69,7 +69,7 @@ A complete, secure, production-ready codebase:
 
 **Vercel Deployment:**
 1. Vercel > New Project
-2. Import bharathk2498/meme-market
+2. Import northleaf-studio/meme-market
 3. Root directory: /frontend
 4. Framework: Next.js
 5. Environment variables:

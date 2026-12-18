@@ -16,7 +16,7 @@
 
 ```bash
 # Download the demo file
-curl -O https://raw.githubusercontent.com/bharathk2498/meme-market/main/demo-perplexity-predictor.html
+curl -O https://raw.githubusercontent.com/northleaf-studio/meme-market/main/demo-perplexity-predictor.html
 
 # Open in browser
 open demo-perplexity-predictor.html  # Mac
@@ -24,7 +24,7 @@ start demo-perplexity-predictor.html  # Windows
 xdg-open demo-perplexity-predictor.html  # Linux
 ```
 
-Or visit: https://bharathk2498.github.io/meme-market/demo-perplexity-predictor.html
+Or visit: https://northleaf-studio.github.io/meme-market/demo-perplexity-predictor.html
 
 **Works without backend** - Uses demo mode to show UI
 
@@ -350,7 +350,7 @@ open demo-perplexity-predictor.html
 ## 🎬 Live Demo
 
 **Standalone:** 
-https://bharathk2498.github.io/meme-market/demo-perplexity-predictor.html
+https://northleaf-studio.github.io/meme-market/demo-perplexity-predictor.html
 
 **Full App:** 
 http://localhost:3000/predict (after starting frontend)
@@ -423,4 +423,4 @@ http://localhost:8000/api/v1/perplexity/analyze-meme
 
 **Ready to see it? Open `demo-perplexity-predictor.html` in your browser right now!**
 
-Repository: https://github.com/bharathk2498/meme-market
+Repository: https://github.com/northleaf-studio/meme-market

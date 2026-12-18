@@ -9,7 +9,7 @@
 
 ### Step 2: Deploy Backend
 1. Click "New Project" > "Deploy from GitHub repo"
-2. Select `bharathk2498/meme-market`
+2. Select `northleaf-studio/meme-market`
 3. Configure:
    - Root directory: `/backend`
    - Build command: `pip install -r requirements.txt`
@@ -40,7 +40,7 @@ Railway will provide a URL like: `https://meme-market-production.up.railway.app`
 
 ### Step 2: Deploy Frontend
 1. Click "New Project"
-2. Import `bharathk2498/meme-market`
+2. Import `northleaf-studio/meme-market`
 3. Configure:
    - Framework: Next.js
    - Root directory: `/frontend`

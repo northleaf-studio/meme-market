@@ -324,7 +324,7 @@ Store all predictions with:
 
 1. Clone Repository
    ```
-   git clone https://github.com/bharathk2498/meme-market.git
+   git clone https://github.com/northleaf-studio/meme-market.git
    cd meme-market
    ```
 

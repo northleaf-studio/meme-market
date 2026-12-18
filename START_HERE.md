@@ -278,5 +278,5 @@ The only question is: **When do you start?**
 
 **Now go read IMPLEMENTATION_GUIDE.md and execute.**
 
-Repository: https://github.com/bharathk2498/meme-market
+Repository: https://github.com/northleaf-studio/meme-market
 Built: October 2025
