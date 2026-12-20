@@ -404,5 +404,5 @@ Just clean, scalable code ready to ship.
 
 **Now execute.**
 
-Built by Claude for Bharath Kumar Byru
+Built by Claude for Northleaf Studio
 October 2025
